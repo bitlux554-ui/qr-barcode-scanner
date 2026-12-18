@@ -1,1 +1,129 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101820">
+<title>Advanced QR & Barcode Scanner</title>
+
+<style>
+* { box-sizing:border-box; }
+
+body {
+  margin:0;
+  padding:16px;
+  background:#101820;
+  color:#fff;
+  font-family:Arial,sans-serif;
+}
+
+header {
+  text-align:center;
+  padding:15px 0;
+}
+
+header h2 { color:#45d6a0; }
+
+.panel {
+  background:#1c2933;
+  border-radius:14px;
+  padding:16px;
+  margin:14px 0;
+}
+
+.modes {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:9px;
+}
+
+.mode {
+  background:#293945;
+  color:white;
+  padding:13px 5px;
+  border:1px solid #40515d;
+  border-radius:9px;
+}
+
+.mode.active {
+  border-color:#45d6a0;
+  color:#45d6a0;
+}
+
+#camera {
+  min-height:230px;
+  background:#080d12;
+  border:2px solid #34434d;
+  border-radius:12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:#9aabb6;
+}
+
+button {
+  cursor:pointer;
+  font-size:14px;
+  font-weight:bold;
+}
+
+#result {
+  overflow-wrap:anywhere;
+  color:#45d6a0;
+}
+
+.status {
+  color:#aab8c2;
+  font-size:13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>ADVANCED SCANNER</h2>
+  <p>QR Code & Barcode Recognition System</p>
+  <p class="status">Multi-engine scanner project</p>
+</header>
+
+<section class="panel">
+  <h3>Scanning Modes</h3>
+  <div class="modes">
+    <button class="mode active">Mode 1</button>
+    <button class="mode">Mode 2</button>
+    <button class="mode">Mode 3</button>
+    <button class="mode">Mode 4</button>
+    <button class="mode">Mode 5</button>
+    <button class="mode">Mode 6</button>
+    <button class="mode">Advanced Engine</button>
+  </div>
+</section>
+
+<section class="panel">
+  <h3>Camera Scanner</h3>
+  <div id="camera">
+    Camera engine will be integrated here.
+  </div>
+  <p class="status">
+    Camera, focus and scanning controls will be added next.
+  </p>
+</section>
+
+<section class="panel">
+  <h3>Scanning Engine</h3>
+  <p>Engine 1: ZXing — planned</p>
+  <p>Engine 2: Native ML Kit — planned</p>
+  <p>Image enhancement — planned</p>
+  <p>Battery optimization — planned</p>
+</section>
+
+<section class="panel">
+  <h3>Scan Result</h3>
+  <p id="result">Waiting for scanner integration...</p>
+</section>
+
+</body>
+</html>
